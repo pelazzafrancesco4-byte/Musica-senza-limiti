@@ -1,0 +1,3 @@
+function playSong(url) {
+    document.getElementById("musicPlayer").src = url + "?autoplay=1";
+}
